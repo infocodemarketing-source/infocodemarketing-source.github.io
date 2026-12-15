@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://infocodemarketing-source.github.io/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <priority>1.00</priority>
-  </url>
+  <url><loc>https://infocodemarketing-source.github.io/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://infocodemarketing-source.github.io/mailing-inss</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://infocodemarketing-source.github.io/mailing-ativos</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://infocodemarketing-source.github.io/mailing-indeferidos</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://infocodemarketing-source.github.io/mailing-cessados</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://infocodemarketing-source.github.io/mailing-concomitantes</loc><lastmod>2026-12-15</lastmod></url>
 </urlset>
