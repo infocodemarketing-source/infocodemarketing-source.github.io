@@ -53,3 +53,37 @@
   .crumb a { color:var(--mut); }
   .prose p { color:#bbb; line-height:1.7; font-size:17px; max-width:760px; margin-bottom:16px; }
   .prose ul { color:#bbb; line-height:1.9; margin:0 0 16px 20px; }
+
+  /* ---- layout estilo Data Stone, tom futurista ---- */
+  .hero2 { display:grid; grid-template-columns:1.4fr 1fr; gap:48px; align-items:center; min-height:calc(100vh - 80px); padding-bottom:40px; }
+  .hero2 h1 { font-size:clamp(40px,5.2vw,74px); line-height:1.02; padding-bottom:.08em; }
+  .hero2 .sub { margin:22px 0 30px; }
+  .ctas { display:flex; flex-wrap:wrap; gap:14px; align-items:center; }
+  .btn.ghost { background:transparent; color:#fff; border:1px solid rgba(255,255,255,.35); box-shadow:none; }
+  .btn.ghost:hover { border-color:#fff; box-shadow:0 0 30px rgba(255,255,255,.15); }
+  .stats { border:1px solid var(--line); border-radius:22px; padding:30px; background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.01)); backdrop-filter:blur(10px); box-shadow:0 0 60px rgba(37,211,102,.08) inset; }
+  .stat { padding:18px 0; border-bottom:1px solid var(--line); }
+  .stat:last-child { border-bottom:0; }
+  .stat b { display:block; font-size:clamp(34px,4vw,48px); letter-spacing:-.02em; background:linear-gradient(90deg,#fff,#25D366); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .stat span { color:var(--mut); font-size:15px; }
+  .pill { display:inline-block; font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:#25D366; border:1px solid rgba(37,211,102,.4); padding:6px 12px; border-radius:999px; margin-bottom:14px; }
+  .plans { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  .plan { position:relative; border:1px solid var(--line); border-radius:22px; padding:30px 26px; background:rgba(255,255,255,.03); display:flex; flex-direction:column; gap:10px; }
+  .plan.hot { border-color:#25D366; box-shadow:0 0 50px rgba(37,211,102,.18); }
+  .plan .badge { position:absolute; top:-12px; left:26px; background:#25D366; color:#000; font-weight:700; font-size:12px; letter-spacing:.1em; padding:5px 12px; border-radius:999px; }
+  .plan h3 { font-size:24px; }
+  .plan .for { color:var(--mut); font-size:14px; }
+  .plan .price { font-size:38px; font-weight:700; letter-spacing:-.02em; margin-top:6px; }
+  .plan .price small { font-size:15px; color:var(--mut); font-weight:400; }
+  .plan ul { list-style:none; margin:8px 0 18px; color:#ccc; line-height:2; font-size:15px; }
+  .plan ul li::before { content:"→ "; color:#25D366; }
+  .plan .btn { margin-top:auto; justify-content:center; width:100%; font-size:17px; padding:16px 20px; }
+  .prod ul { list-style:none; margin-top:12px; color:#bbb; font-size:14px; line-height:1.9; }
+  .prod ul li::before { content:"✓ "; color:#25D366; }
+  .prod .lnk { display:inline-block; margin-top:14px; color:#25D366; text-decoration:none; font-weight:500; }
+  .ent { border:1px solid rgba(37,211,102,.45); border-radius:26px; padding:44px; background:radial-gradient(circle at 80% 20%,rgba(37,211,102,.15),transparent 55%),rgba(255,255,255,.02); }
+  .ent p { color:#bbb; max-width:640px; margin:12px 0 26px; line-height:1.6; }
+  .proof { text-align:center; padding:30px 0 10px; }
+  .proof b { font-size:clamp(40px,6vw,72px); letter-spacing:-.03em; background:linear-gradient(90deg,#fff,#25D366); -webkit-background-clip:text; background-clip:text; color:transparent; display:block; }
+  .proof span { color:var(--mut); }
+  @media (max-width:860px){ .hero2{ grid-template-columns:1fr; padding-top:20px; } }
