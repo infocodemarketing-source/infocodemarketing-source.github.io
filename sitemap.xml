@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://mailingbrasil.com.br/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
-  <url><loc>https://mailingbrasil.com.br/mailing-inss</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
-  <url><loc>https://mailingbrasil.com.br/mailing-ativos</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
-  <url><loc>https://mailingbrasil.com.br/mailing-cessados</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
-  <url><loc>https://mailingbrasil.com.br/mailing-concomitantes</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
-  <url><loc>https://mailingbrasil.com.br/mailing-indeferidos</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
-  <url><loc>https://mailingbrasil.com.br/dados-de-empresas</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority><image:image><image:loc>https://mailingbrasil.com.br/og.png</image:loc></image:image></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://mailingbrasil.com.br/</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://mailingbrasil.com.br/enriquecimento-de-dados</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/mailing-segmentado</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/dados-de-empresas</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/mailing-inss</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/mailing-ativos</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/mailing-cessados</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/mailing-concomitantes</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://mailingbrasil.com.br/mailing-indeferidos</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
