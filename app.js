@@ -44,3 +44,5 @@ const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (i < cells.length) { fill(cells[i++]); setTimeout(tick, 260); } else finish();
   }, 900);
 })();
+
+(function(){var t=document.querySelectorAll('.ptabs [data-tab]');t.forEach(function(b){b.addEventListener('click',function(){t.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});document.querySelectorAll('[data-panel]').forEach(function(p){p.hidden=p.getAttribute('data-panel')!==b.getAttribute('data-tab')});});});})();
